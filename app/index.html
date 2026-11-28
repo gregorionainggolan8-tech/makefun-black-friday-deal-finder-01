@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrostFind — Black Friday &amp; Cyber Monday deal finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, checked by hand on 28–29 Nov 2026: sale price, usual price, discount, store link and an honest verdict on every deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><g stroke="#f5b301" stroke-width="2.4" stroke-linecap="round"><line x1="16" y1="3" x2="16" y2="29"/><line x1="4.7" y1="9.5" x2="27.3" y2="22.5"/><line x1="4.7" y1="22.5" x2="27.3" y2="9.5"/><line x1="16" y1="3" x2="11" y2="8"/><line x1="16" y1="3" x2="21" y2="8"/><line x1="16" y1="29" x2="11" y2="24"/><line x1="16" y1="29" x2="21" y2="24"/></g></svg>
+      </span>
+      <span class="brand-text"><strong>FrostFind</strong><span class="brand-sub">Black Friday &amp; Cyber Monday deals</span></span>
+    </a>
+    <p class="sale-dates">Sale windows: Amazon 19–30 Nov · Best Buy 19–28 Nov · Target 22–29 Nov · Walmart 23–29 Nov · Cyber Monday 30 Nov</p>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Real deals. Checked by hand. No inflated promises.</h1>
+    <p class="hero-sub">28 deals from Amazon, Best Buy, Target and Walmart. Every price was read in a deals source that names the store on 28–29 Nov 2026, and every card says whether it is really a deal — a new low, a strong price, a routine sale, or an inflated list price.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <section id="controls" class="controls" aria-label="Find deals">
+    <div class="control-row">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “airpods”, “dyson”, “tv”… " autocomplete="off">
+      </label>
+      <label>Category
+        <select id="category"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="discount"></select>
+      </label>
+      <label>Sort by
+        <select id="sort"></select>
+      </label>
+    </div>
+    <p id="count" class="count" aria-live="polite"></p>
+  </section>
+
+  <main id="view"></main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <h2>How FrostFind checks a deal</h2>
+    <p>Each price was read in a deals source that names the store — The Shortcut, Benzinga via TradingView, ProductBible, FlashDealFeed, or Popular Science — on the date shown on its card. The discount is computed from the two prices, so it always adds up. A store link opens that store’s own listing for the exact product. Prices change fast during Black Friday week: check the live price before you buy.</p>
+    <p class="footer-note">FrostFind is an independent deal finder. It is not affiliated with Amazon, Best Buy, Target, Walmart, or any brand shown here. Prices checked 28–29 Nov 2026 (WIB).</p>
+  </div>
+</footer>
+</body>
+</html>
